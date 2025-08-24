@@ -1,0 +1,23 @@
+# users.yaml — archivo de credenciales para streamlit-authenticator
+# Guarda este archivo junto a tu app .py (o cárgalo como Secret File en tu hosting).
+# IMPORTANTE: Usa hashes bcrypt, no contraseñas en texto plano.
+
+credentials:
+  usernames:
+    gustavo.gaete:
+      email: gustavogaeteahumada@gmail.com
+      name: Gustavo Gaete Administrador
+      password: "$2b$12$.Y8cCsP4V/pDj7so.tqsP.kjp4YY1Vfz33FmO9e3RNsHM3mbq2h.u"
+
+    cinthia.landeros:
+      email: cinthia.landeros@gmail.com
+      name: Cinthia Landeros
+      password: "$2b$12$P2haDFR02p1AekGYwWpeYuF/mNNiH./uQC0orOXTVkVLY6KctirD2"
+
+cookie:
+  name: cotizador_cookie8
+  key: "MyS3cretKey2025!!##"   # cámbialo por algo único y largo
+  expiry_days: 15
+
+preauthorized:
+  emails: []
